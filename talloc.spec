@@ -1,13 +1,13 @@
 Summary:	The talloc library - a hierarchical pool based memory system
 Summary(pl.UTF-8):	Biblioteka talloc - system przydzielania pamięci oparty na hierarchicznej puli
 Name:		talloc
-Version:	2.4.4
-Release:	2
+Version:	2.5.0
+Release:	1
 Epoch:		2
 License:	LGPL v3+
 Group:		Libraries
 Source0:	https://download.samba.org/pub/talloc/%{name}-%{version}.tar.gz
-# Source0-md5:	a385dd581b4b588873338d182294cf36
+# Source0-md5:	d56f69f6059b37aa26013a66904f6340
 URL:		https://talloc.samba.org/
 BuildRequires:	docbook-dtd42-xml
 BuildRequires:	docbook-style-xsl-nons
@@ -118,25 +118,25 @@ rm -rf $RPM_BUILD_ROOT
 
 %files
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/libtalloc.so.*.*.*
-%attr(755,root,root) %ghost %{_libdir}/libtalloc.so.2
+%{_libdir}/libtalloc.so.*.*.*
+%ghost %{_libdir}/libtalloc.so.2
 
 %files devel
 %defattr(644,root,root,755)
 %doc talloc_guide.txt
-%attr(755,root,root) %{_libdir}/libtalloc.so
+%{_libdir}/libtalloc.so
 %{_includedir}/talloc.h
 %{_pkgconfigdir}/talloc.pc
 %{_mandir}/man3/talloc.3*
 
 %files -n python3-talloc
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/libpytalloc-util.cpython-3*.so.*.*.*
-%attr(755,root,root) %ghost %{_libdir}/libpytalloc-util.cpython-3*.so.2
-%attr(755,root,root) %{py3_sitedir}/talloc.cpython-3*.so
+%{_libdir}/libpytalloc-util.cpython-3*.so.*.*.*
+%ghost %{_libdir}/libpytalloc-util.cpython-3*.so.2
+%{py3_sitedir}/talloc.cpython-3*.so
 
 %files -n python3-talloc-devel
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/libpytalloc-util.cpython-3*.so
+%{_libdir}/libpytalloc-util.cpython-3*.so
 %{_includedir}/pytalloc.h
 %{_pkgconfigdir}/pytalloc-util.cpython-3*.pc
