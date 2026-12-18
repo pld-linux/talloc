@@ -1,13 +1,13 @@
 Summary:	The talloc library - a hierarchical pool based memory system
 Summary(pl.UTF-8):	Biblioteka talloc - system przydzielania pamięci oparty na hierarchicznej puli
 Name:		talloc
-Version:	2.5.0
+Version:	2.6.0
 Release:	1
 Epoch:		2
 License:	LGPL v3+
 Group:		Libraries
 Source0:	https://download.samba.org/pub/talloc/%{name}-%{version}.tar.gz
-# Source0-md5:	d56f69f6059b37aa26013a66904f6340
+# Source0-md5:	0b40e0e5430ac59fbfdd03453de84ca3
 URL:		https://talloc.samba.org/
 BuildRequires:	docbook-dtd42-xml
 BuildRequires:	docbook-style-xsl-nons
