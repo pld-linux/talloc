@@ -39,7 +39,7 @@ opartego na hierarchicznej puli wraz z destruktorami.
 Summary:	Development files for the talloc library
 Summary(pl.UTF-8):	Pliki programistyczne biblioteki talloc
 Group:		Development/Libraries
-Requires:	%{name} = %{epoch}:%{version}-%{release}
+Requires:	%{name}%{?_isa} = %{epoch}:%{version}-%{release}
 Provides:	libtalloc-devel = 2:%{version}-%{release}
 Obsoletes:	libtalloc-devel < 2:2.0.7-2
 Obsoletes:	libtalloc-static < 2:2.0.5
@@ -56,8 +56,8 @@ biblioteki talloc.
 Summary:	Python 3 binding for talloc library
 Summary(pl.UTF-8):	Wiązanie Pythona 3 do biblioteki talloc
 Group:		Libraries/Python
-Requires:	%{name} = %{epoch}:%{version}-%{release}
-Requires:	python3-libs >= 1:3.2
+Requires:	%{name}%{?_isa} = %{epoch}:%{version}-%{release}
+Requires:	python3-libs%{?_isa} >= 1:3.2
 
 %description -n python3-talloc
 Python 2 binding for talloc library.
@@ -69,9 +69,9 @@ Wiązanie Pythona 3 do biblioteki talloc.
 Summary:	Development files for Python 3 pytalloc-util library
 Summary(pl.UTF-8):	Pliki programistyczne biblioteki pytalloc-util dla Pythona 3
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{epoch}:%{version}-%{release}
-Requires:	python3-devel >= 1:3.2
-Requires:	python3-talloc = %{epoch}:%{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{epoch}:%{version}-%{release}
+Requires:	python3-devel%{?_isa} >= 1:3.2
+Requires:	python3-talloc%{?_isa} = %{epoch}:%{version}-%{release}
 
 %description -n python3-talloc-devel
 Development files for Python 3 pytalloc-util library.
